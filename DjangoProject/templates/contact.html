@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    {% include 'menu.html' %}
+    <h1>Enter Contact Details</h1>
+
+    <form method='post' action="/process">
+    {% csrf_token %}
+    To : <input type="text" name="txt1" />
+    Subject : <input type="text" name="txt2" />
+    Body : <input type="text" name="txt3" />
+
+    Name: <input type="text" name="txt2" />
+    Mobile Number : <input type="text" name="txt2" />
+    Message: <input type="text" name="txt3" />
+    <input type="submit"/>
+
+    
+</body>
+</html>
